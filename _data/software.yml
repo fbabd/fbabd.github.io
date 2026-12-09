@@ -17,7 +17,7 @@
   kind: python package
   description: >-
     Antibody binding affinity prediction and CDR optimization from sequence.
-    Install with pip install [PACKAGE NAME].
+    Install with <code>pip install AbAffinity</code>.
 - name: EpiFitScout
   url: "https://github.com/fbabd/EpiFitScout"
   kind: python package
