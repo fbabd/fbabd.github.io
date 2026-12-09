@@ -1,0 +1,26 @@
+# Tools and code shown in the Software section of the homepage.
+- name: SPICE
+  url: "https://spice.cs.ucr.edu/"
+  kind: web server
+  description: >-
+    Comparative structural analysis of protein complexes: interface mapping,
+    hydrogen bonds and salt bridges, energetics and variant-level comparison,
+    in the browser with no installation. NAR Web Server Issue 2026.
+- name: PyPdbComplex
+  url: "https://github.com/fbabd/PyPdbComplex"
+  kind: python package
+  description: >-
+    The analysis engine behind SPICE, for scripting the same structural and
+    physicochemical calculations across many complexes.
+- name: Ab-Affinity
+  url: "https://github.com/fbabd/AbAffinity"
+  kind: python package
+  description: >-
+    Antibody binding affinity prediction and CDR optimization from sequence.
+    Install with <code>pip install AbAffinity</code>.
+- name: EpiFitScout
+  url: "https://github.com/fbabd/EpiFitScout"
+  kind: python package
+  description: >-
+    Search real antibody chains for CDR loops that fit an epitope, and rank 
+    them by how their backbone complements it.

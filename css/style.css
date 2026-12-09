@@ -1,66 +1,163 @@
 /* ===================================================
-   Jon Barron-faithful academic CSS
+   Academic homepage styles, adapted from Jon Barron's site.
+   One column, 800px wide, Lato, blue links that turn orange on hover.
    =================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap');
-
-a { color: #1772d0; text-decoration: none; }
-a:focus, a:hover { color: #f09228; text-decoration: none; }
-
-body, td, th, tr, p, a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+:root {
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --text: #222;
+  --muted: #888;
+  --rule: #eee;
 }
-strong { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; }
-heading { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 22px; }
-papertitle { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; font-weight: 700; }
-name { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 32px; }
+
+html { -webkit-text-size-adjust: 100%; }
 
 body {
-  padding: 2.5%;
   margin: 0;
-  background-color: #ffffff;
+  padding: 2.5%;
+  background: #fff;
+  color: var(--text);
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
-/* Utility classes */
-.papertitle { font-weight: 700; }
-.name { font-size: 32px; }
+.container { max-width: 800px; margin: 0 auto; }
 
-/* Section separator */
-hr.section-sep {
-  border: none;
-  border-top: 1px solid #eee;
-  margin: 0 20px;
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus { color: var(--link-hover); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--link-hover); outline-offset: 2px; }
+
+p { margin: 0 0 1em; }
+
+/* ---------- Headings and sections ---------- */
+.name { font-size: 32px; margin: 0 0 4px; text-align: center; }
+.name a { color: #333; }
+
+h2 {
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 14px;
 }
 
-/* Publication row: yellow on hover */
-.pub-row:hover { background-color: #ffffd0; }
+.section { padding: 20px; }
+.section-sep { border: none; border-top: 1px solid var(--rule); margin: 0 20px; }
 
-/* Page navigation (sub-links) */
-.page-nav { font-size: 13px; }
-.page-nav a { color: #888; }
-.page-nav a:hover { color: #f09228; }
-.page-nav a.active { color: #222; font-weight: 700; }
-
-/* News date column */
-.news-date {
-  color: #888;
-  white-space: nowrap;
-  padding-right: 16px;
-  vertical-align: top;
-  padding-top: 2px;
-}
-
-/* Year label for publications page */
 .year-heading {
   font-size: 18px;
   font-weight: 700;
   color: #333;
+  margin: 0;
   padding: 20px 20px 4px;
 }
 
-/* Mobile: stack header columns */
-@media screen and (max-width: 600px) {
-  .header-photo-cell { display: none; }
-  body { padding: 4%; }
+/* ---------- Navigation ---------- */
+.page-nav { font-size: 13px; text-align: center; padding: 8px 0; }
+.page-nav a { color: var(--muted); }
+.page-nav a:hover { color: var(--link-hover); }
+.page-nav a.active { color: var(--text); font-weight: 700; }
+
+.compact-header { padding: 20px 20px 4px; }
+
+/* ---------- Homepage header: bio left, photo right ---------- */
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  padding: 2.5%;
 }
+.intro-text { flex: 1 1 63%; }
+.intro-text .page-nav { border-bottom: 1px solid var(--rule); margin-bottom: 14px; }
+.intro-photo { flex: 0 0 32%; text-align: center; }
+.intro-photo img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+}
+.contact-links { text-align: center; }
+
+.job-market {
+  border-left: 3px solid var(--link-hover);
+  background: #fff8ef;
+  padding: 8px 12px;
+}
+
+/* ---------- Two-column rows: date | text ---------- */
+.entries { display: grid; grid-template-columns: max-content 1fr; column-gap: 16px; row-gap: 10px; }
+.entries .when { color: var(--muted); white-space: nowrap; }
+.entries .what p:last-child { margin-bottom: 0; }
+
+/* ---------- Research themes and software ---------- */
+.themes { margin: 0; padding-left: 18px; }
+.themes li { margin-bottom: 8px; }
+.software-kind { color: var(--muted); font-size: 12px; }
+
+/* ---------- Publications ---------- */
+.pub-row { padding: 15px 20px; display: flex; gap: 20px; }
+.pub-row:hover { background-color: #ffffd0; }
+.pub-thumb { flex: 0 0 25%; }
+.pub-thumb img { width: 100%; border-radius: 8px; border: 1px solid #ddd; }
+.pub-body { flex: 1; min-width: 0; }
+.papertitle { font-weight: 700; }
+.me { font-weight: 700; }
+
+.pub-type {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 5px;
+  font-size: 11px;
+  line-height: 16px;
+  color: #666;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  vertical-align: 1px;
+}
+.pub-type-preprint { color: #a15c00; border-color: #e8c08a; }
+
+button.toggle {
+  font: inherit;
+  color: var(--link);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+button.toggle:hover { color: var(--link-hover); }
+
+.pub-abstract { margin-top: 8px; color: #444; }
+.pub-bibtex {
+  margin-top: 8px;
+  padding: 8px;
+  background: #f6f6f6;
+  border: 1px solid var(--rule);
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+/* ---------- Footer ---------- */
+.site-footer { padding: 10px 20px 20px; text-align: center; color: #aaa; font-size: 13px; }
+.site-footer p { margin: 4px 0; }
+.site-footer a { color: #aaa; }
+.site-footer a:hover { color: var(--link-hover); }
+
+/* ---------- Phones ---------- */
+@media screen and (max-width: 600px) {
+  body { padding: 4%; }
+  .intro { flex-direction: column-reverse; padding: 0; }
+  .intro-photo img { max-width: 140px; }
+  .section, .pub-row { padding-left: 0; padding-right: 0; }
+  .section-sep { margin: 0; }
+  .year-heading { padding-left: 0; }
+  .pub-row { flex-direction: column; gap: 10px; }
+  .pub-thumb img { max-width: 240px; }
+  .entries { grid-template-columns: 1fr; row-gap: 2px; }
+  .entries .what { margin-bottom: 10px; }
+}
+.muted { color: var(--muted); }
+.edu .what { margin-bottom: 10px; }
