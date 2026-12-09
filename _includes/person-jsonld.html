@@ -1,0 +1,18 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.author.name | jsonify }},
+  "alternateName": {{ site.author.alternate_name | jsonify }},
+  "url": {{ site.url | jsonify }},
+  "image": {{ "/images/profile.jpg" | absolute_url | jsonify }},
+  "jobTitle": "PhD Candidate in Computer Science",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "University of California, Riverside"},
+  "sameAs": [
+    "https://scholar.google.com/citations?user=IoJLLqQAAAAJ",
+    "https://github.com/fbabd",
+    "https://www.linkedin.com/in/fbabd",
+    "https://www.researchgate.net/profile/Faisal-Bin-Ashraf"
+  ]
+}
+</script>

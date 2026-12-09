@@ -1,0 +1,84 @@
+# ------------------------------------------------------------------
+# Site settings. Most day-to-day edits happen here, in _publications/
+# and in _news/. Restart `jekyll serve` after changing this file.
+# ------------------------------------------------------------------
+title: Faisal B. Ashraf
+tagline: ML & Computational Biology Research
+description: >-
+  Faisal B. Ashraf is a PhD candidate in Computer Science at UC Riverside
+  developing protein language models and structure-aware AI for
+  antibody–antigen interaction prediction and antibody design.
+url: "https://fbabd.github.io"
+baseurl: ""
+lang: en_US
+# Image for link previews (Slack, LinkedIn, X) on every page.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/profile.jpg
+
+author:
+  name: Faisal B. Ashraf
+  alternate_name: Faisal Bin Ashraf
+  # This exact string is bolded wherever it appears in an author list.
+  short_name: F. B. Ashraf
+  email: faisal.b.ashraf@gmail.com
+  location: Riverside, CA
+
+# Contact links shown under the bio, in this order.
+links:
+  - name: Email
+    url: "mailto:faisal.b.ashraf@gmail.com"
+  - name: Scholar
+    url: "https://scholar.google.com/citations?hl=en&user=IoJLLqQAAAAJ&view_op=list_works&sortby=pubdate"
+  - name: GitHub
+    url: "https://github.com/fbabd"
+  - name: LinkedIn
+    url: "https://www.linkedin.com/in/fbabd/"
+  - name: ResearchGate
+    url: "https://www.researchgate.net/profile/Faisal-Bin-Ashraf"
+  - name: CV
+    # To host the CV on the site instead, add the PDF as files/cv.pdf
+    # and change this to: /files/cv.pdf
+    url: "https://drive.google.com/file/d/14FEcbwWBn3ByRqUj67aRkzr9KJ3o1tgN/view?usp=sharing"
+
+scholar_url: "https://scholar.google.com/citations?hl=en&user=IoJLLqQAAAAJ&view_op=list_works&sortby=pubdate"
+
+# Job-market note on the homepage. Delete the line (or leave it empty) to hide it.
+job_market: >-
+  On the job market (graduating by Spring 2027), seeking Research Scientist
+  roles in AI/ML for protein and antibody design, or a postdoc.
+
+# How many news items the homepage shows.
+news_on_home: 6
+
+# Set to true to show a teaser figure next to each paper (Jon Barron style).
+# Each paper uses the `image:` set in its file under _publications/.
+show_thumbnails: false
+
+# ------------------------------------------------------------------
+# Content collections: one Markdown file per item.
+# ------------------------------------------------------------------
+collections:
+  publications:
+    output: false
+  news:
+    output: false
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+
+# No gem theme: all layouts and styles live in this repo.
+theme: null
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
