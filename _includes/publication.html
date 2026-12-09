@@ -1,0 +1,43 @@
+{%- comment -%}
+  Renders one paper. Usage: {% include publication.html pub=paper abstract=true %}
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- assign me = '<span class="me">' | append: site.author.short_name | append: '</span>' -%}
+{%- assign pid = pub.id | slugify -%}
+{%- case pub.type -%}
+  {%- when "preprint" -%}{%- assign label = "Preprint" -%}
+  {%- when "workshop" -%}{%- assign label = "Workshop" -%}
+  {%- when "conference" -%}{%- assign label = "Conference" -%}
+  {%- when "abstract" -%}{%- assign label = "Abstract" -%}
+  {%- else -%}{%- assign label = "Journal" -%}
+{%- endcase -%}
+<div class="pub-row{% if site.show_thumbnails and pub.image %} has-thumb{% endif %}">
+  {%- if site.show_thumbnails and pub.image %}
+  <div class="pub-thumb"><img src="{{ pub.image | relative_url }}" alt="" loading="lazy"></div>
+  {%- endif %}
+  <div class="pub-body">
+    <a href="{{ pub.url }}" class="papertitle">{{ pub.title }}</a>
+    <span class="pub-type pub-type-{{ pub.type }}">{{ label }}</span>
+    <br>
+    {{ pub.authors | replace: site.author.short_name, me }}
+    <br>
+    <em>{{ pub.venue }}</em>{% if pub.venue_note %}, {{ pub.venue_note }}{% endif %}, {{ pub.year }}
+    {%- if pub.also %} &nbsp;&middot;&nbsp; also <em>{{ pub.also }}</em>{% endif %}
+    <br>
+    <span class="pub-links">
+    {%- for link in pub.links -%}
+      {%- unless forloop.first %} &nbsp;/&nbsp; {% endunless -%}
+      <a href="{{ link.url }}">{{ link.name }}</a>
+    {%- endfor -%}
+    {%- assign abstract = pub.content | strip -%}
+    {%- if include.abstract and abstract != "" %} &nbsp;/&nbsp; <button type="button" class="toggle" aria-expanded="false" aria-controls="abs-{{ pid }}">abstract</button>{% endif -%}
+    {%- if include.abstract and pub.bibtex and pub.bibtex != "" %} &nbsp;/&nbsp; <button type="button" class="toggle" aria-expanded="false" aria-controls="bib-{{ pid }}">bibtex</button>{% endif -%}
+    </span>
+    {%- if include.abstract and abstract != "" %}
+    <div class="pub-abstract" id="abs-{{ pid }}" hidden>{{ abstract | markdownify }}</div>
+    {%- endif %}
+    {%- if include.abstract and pub.bibtex and pub.bibtex != "" %}
+    <pre class="pub-bibtex" id="bib-{{ pid }}" hidden>{{ pub.bibtex | strip | escape }}</pre>
+    {%- endif %}
+  </div>
+</div>

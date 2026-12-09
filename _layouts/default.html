@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+  {% if page.url == "/" %}{% include person-jsonld.html %}{% endif %}
+</head>
+<body>
+<div class="container">
+
+  {% unless page.full_header %}
+  <header class="compact-header">
+    <p class="name"><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></p>
+    {% include nav.html %}
+  </header>
+  <hr class="section-sep">
+  {% endunless %}
+
+  <main>
+    {{ content }}
+  </main>
+
+  <hr class="section-sep">
+  <footer class="site-footer">
+    <p>
+      &copy; {{ site.time | date: "%Y" }} {{ site.author.name }} &nbsp;&middot;&nbsp;
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      &nbsp;&middot;&nbsp; {{ site.author.location }}
+    </p>
+    <p>Design adapted from <a href="https://jonbarron.info/">Jon Barron's website</a></p>
+  </footer>
+
+</div>
+<script src="{{ '/js/main.js' | relative_url }}" defer></script>
+</body>
+</html>

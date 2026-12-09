@@ -1,323 +1,152 @@
-<!DOCTYPE HTML>
-<html lang="en">
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Faisal B. Ashraf</title>
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://fbabd.github.io/">
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/24270121?v=4">
-  <meta property="og:url" content="https://fbabd.github.io/">
-  <meta property="og:type" content="website">
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Faisal B. Ashraf is a PhD candidate at UC Riverside developing structure-aware language models for antibody–antigen interaction prediction.">
-  <meta name="keywords" content="Faisal B. Ashraf, Machine Learning, Computational Biology, Antibody Modeling, Protein Language Models, Bioinformatics, UC Riverside">
-  <meta name="author" content="Faisal B. Ashraf">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://fbabd.github.io/">
-  <meta property="og:title" content="Faisal Bin Ashraf | ML & Computational Biology Research">
-  <meta property="og:description" content="PhD Candidate at UC Riverside — building structure-aware language models for antibody design.">
-  <meta property="og:site_name" content="Faisal Bin Ashraf">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Faisal Bin Ashraf | ML & Computational Biology Research">
+---
+layout: default
+full_header: true
+---
+<section class="intro">
+  <div class="intro-text">
+    <p class="name">{{ site.author.name }}</p>
+    {% include nav.html %}
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org", "@type": "Person",
-    "name": "Faisal B. Ashraf", "url": "https://fbabd.github.io/",
-    "sameAs": [
-      "https://scholar.google.com/citations?user=IoJLLqQAAAAJ",
-      "https://www.linkedin.com/in/fbabd",
-      "https://github.com/fbabd"
-    ],
-    "jobTitle": "Researcher in Machine Learning and Computational Biology",
-    "affiliation": {"@type": "CollegeOrUniversity", "name": "University of California, Riverside"}
-  }
-  </script>
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-</head>
+    <p style="text-align: justify">
+      I'm a PhD Candidate in Computer Science at the
+      <em>University of California, Riverside</em>,
+      working in the <a href="https://www.cs.ucr.edu/~stelo/">Lonardi Lab</a>. 
+      I work at the intersection of <strong>machine learning</strong> and 
+      <strong>protein science</strong>, building <strong></strong>multi-modal AI models</strong> 
+      to understand antibody-antigen interactions and guide antibody design.
+    </p>
+    <p style="text-align: justify">
+      My models learn from protein sequences, 3D structures and physicochemical properties to 
+      predict binding, capture the effects of mutations, and design better therapeutic candidates. 
+      My work spans protein language models, structure-based learning, and generative models 
+      for sequence and structure design.
+    </p>
 
-<body>
-<table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-<tr style="padding:0px">
-<td style="padding:0px">
+    <p class="contact-links">
+      {%- for link in site.links -%}
+        {%- unless forloop.first %} &nbsp;/&nbsp; {% endunless -%}
+        <a href="{{ link.url | relative_url }}">{{ link.name }}</a>
+      {%- endfor -%}
+    </p>
 
-  <!--==========================================================
-      HEADER — bio (left 63%) · photo (right 37%)
-      ==========================================================-->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr style="padding:0px">
+    {% if site.job_market and site.job_market != "" %}
+    <p class="job-market">{{ site.job_market }}</p>
+    {% endif %}
+  </div>
 
-    <td style="padding:2.5%;width:63%;vertical-align:middle">
-      <p class="name" style="text-align:center;">
-        Faisal B. Ashraf
-      </p>
-      <p class="page-nav" style="text-align:center;border-bottom:1px solid #eee;padding-top:8px;margin-top:4px;padding-bottom:8px;">
-        <a href="index.html" class="active">About</a> &nbsp;&middot;&nbsp;
-        <a href="publications.html">Publications</a> &nbsp;&middot;&nbsp;
-        <a href="news.html">News</a> &nbsp;&middot;&nbsp;
-        <a href="experience.html">Experience</a>
-      </p>
-      <p>
-        I'm a PhD Candidate in Computer Science at the
-        <a href="https://www.cs.ucr.edu/" target="_blank" rel="noopener">University of California, Riverside</a>,
-        where I build <strong>multi-modal AI models</strong> for understanding
-        antibody–antigen interactions and guiding antibody design, supervised by
-        <a href="https://www.cs.ucr.edu/~stelo/" target="_blank" rel="noopener">Prof. Stefano Lonardi</a>.
-    
-      </p>
-      <p>
-        My research integrates protein sequences, 3D structural context, and
-        physicochemical properties to predict binding, capture mutation effects,
-        and optimize therapeutic candidates. I am broadly interested in
-        protein language modeling, structure-based learning, graph neural networks,
-        and generative models for biomolecules and antibody design.
-      </p>
-      <p style="text-align:center">
-        <a href="mailto:faisal.b.ashraf@gmail.com">Email</a> &nbsp;/&nbsp;
-        <a href="https://scholar.google.com/citations?hl=en&amp;user=IoJLLqQAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Scholar</a> &nbsp;/&nbsp;
-        <a href="https://github.com/fbabd" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
-        <a href="https://www.linkedin.com/in/fbabd/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;/&nbsp;
-        <a href="https://www.researchgate.net/profile/Faisal-Bin-Ashraf" target="_blank" rel="noopener">ResearchGate</a> &nbsp;/&nbsp;
-        <a href="https://drive.google.com/file/d/14FEcbwWBn3ByRqUj67aRkzr9KJ3o1tgN/view?usp=sharing" target="_blank" rel="noopener">CV</a>
-      </p>
+  <div class="intro-photo">
+    <img src="{{ '/images/profile.jpg' | relative_url }}" alt="Photo of {{ site.author.name }}" width="200" height="200">
+  </div>
+</section>
 
-      <p>
-        📌 On the job market (graduating by Spring 2027). Seeking Research Scientist roles in 
-        AI/ML for Protein & Antibody Design or Postdoc.
-      </p>
-      
-    </td>
+<hr class="section-sep">
 
-    <td class="header-photo-cell" style="padding:2.5%;width:37%;max-width:37%;vertical-align:middle;text-align:center;">
-      <img style="width:100%;max-width:200px;object-fit:cover;border-radius:50%;border:1px solid #ddd;"
-           src="images/IMG_7775.jpeg"
-           alt="Faisal Bin Ashraf" width="200" height="200">
-    </td>
+<!-- DRAFT: research themes written from your bio and papers. Edit freely. -->
+<section class="section">
+  <h2>Research Overview</h2>
+  <ul class="themes">
+    <li style="text-align: justify">
+      <strong>Can we design antibodies from sequence alone?</strong><br/>
+      A sequence is what a lab can actually express, so working in sequence space leads directly to candidates 
+      someone can make and test. With <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014924">Ab-Affinity</a>
+       I fine-tuned a protein language model to predict binding affinity 
+      against a target peptide and used it to optimize CDRs. 
+      Binding, though, depends on interface geometry, which a sequence model does not see directly, so in later 
+      work (<a href="https://doi.org/10.1021/acs.jcim.5c00973">JCIM 2025</a>) I made the language model structure-aware.
+      It infers geometric features from sequence and uses them for downstream prediction, which improved binding and 
+      neutralization prediction well beyond the sequence-only version. 
+      A further gap is that antibody language models are trained on antibodies alone, with no antigen context, and binding 
+      is highly target-specific. So what a binding site should look like cannot be learned from antibodies in isolation, without target antigen context. 
+      In <a href="https://www.biorxiv.org/content/10.64898/2026.10.19.760314v1.full">LangAAI</a> 
+      I made the antigen sequence an input, and it works across targets without a 3D structure, docking pose or 
+      epitope annotation to desgin candidate antibodies and explore binding affinity landscape. 
+      <!-- So far the answer 
+      looks like yes, sequence-only models can guide antibody optimization, including for targets with no solved complex. 
+      What remains open is how far this holds beyond viral antigens, and whether the gains survive wet-lab validation 
+      at scale rather than for a handful of top candidates. -->
+    </li>
+    <li style="text-align: justify">
+      <strong>How do we decide which designs are worth testing?</strong><br/> 
+      Generative models now produce far more candidate structures than any lab can evaluate, and the bottleneck has 
+      moved from generation to triage. What's missing is a fast, consistent way to look at a proposed complex and say 
+      something concrete about its interface. I built <a href="https://spice.cs.ucr.edu/">SPICE</a>, a web platform 
+      that takes protein-protein complex structures and computes hydrogen bonds, salt bridges, disulfide bonds, interface maps, 
+      solvent accessibility and van der Waals energetics, and compares several complexes side by side. 
+      <!-- So the answer is yes in part: these properties can be 
+      measured quickly enough to rank designs before anything reaches the bench. What remains open is which of them 
+      actually predict experimental success, and how to combine them into a filter that reliably sorts good candidates 
+      from plausible-looking ones. -->
+      <!-- (<a href="https://doi.org/10.1021/acs.jcim.5c00973">JCIM 2025</a>). -->
+    </li>
+    <li style="text-align: justify">
+      <strong>Why do designed antibodies look right but fail to bind?</strong><br/> 
+      Generative models routinely produce candidates that are shape-complementary at the interface, yet most do not bind 
+      when tested. That gap suggests geometry alone is not what binding rests on, and that the chemistry of the interface, 
+      its hydrogen bonds, salt bridges and energetics, is doing work the models never see. I'm comparing these properties 
+      across natural complexes and generated ones to find where designs fall short, and developing generative models that 
+      accounts for them while candidates are being proposed rather than only when they are scored. This is ongoing. If the 
+      physics-aware version holds up, a larger share of designed candidates should succeed.
+    </li>
+  </ul>
+</section>
 
-  </tr>
-    
-  </tbody></table>
+<hr class="section-sep">
 
-  <hr class="section-sep">
+<section class="section">
+  <h2>Latest News</h2>
+  {% assign recent_news = site.news | sort: "date" | reverse %}
+  <div class="entries">
+    {% for item in recent_news limit: site.news_on_home %}
+    <div class="when">{{ item.date | date: "%b '%y" }}</div>
+    <div class="what">{{ item.content | markdownify | remove: "<p>" | remove: "</p>" | strip }}</div>
+    {% endfor %}
+  </div>
+  <p style="margin-top:14px"><a href="{{ '/news.html' | relative_url }}">See all news &rarr;</a></p>
+</section>
 
-  <!--==========================================================
-      LATEST NEWS
-      ==========================================================-->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:20px;width:100%;vertical-align:middle">
-      <heading>News</heading>
-      <br><br>
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;"><tbody>
-        <tr><td class="news-date">Nov&thinsp;'26</td><td>A paper on improved antibody design is published in <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014924" target="_blank" rel="noopener">PLoS Computational Biology</a></td></tr>
-        <tr><td class="news-date">May&thinsp;'26</td><td>SPICE is published in <a href="https://doi.org/10.1093/nar/gkag415" target="_blank" rel="noopener">Nucleic Acids Research</a></td></tr>
-        <tr><td class="news-date">Mar&thinsp;'26</td><td>Reviewer at ACM BCB&thinsp;'26</td></tr>
-        <tr><td class="news-date">Feb&thinsp;'26</td><td><a href="https://spice.cs.ucr.edu/" target="_blank" rel="noopener">SPICE</a> webapp to analyse and compare protein complexes is live!</td></tr>
-        <tr><td class="news-date">Dec&thinsp;'25</td><td>Sub-reviewer at RECOMB&thinsp;'26</td></tr>
-        <tr><td class="news-date">Aug&thinsp;'25</td><td>Structure-aware LLM paper published at <a href="https://pubs.acs.org/doi/10.1021/acs.jcim.5c00973" target="_blank" rel="noopener">J. Chem. Inf. Model.</a></td></tr>
-        <tr><td class="news-date">Jun&thinsp;'25</td><td>Bioinformatics R&amp;D internship at Exact Sciences, San Diego</td></tr>
-      </tbody></table>
-      <p><a href="news.html">See all news &rarr;</a></p>
-    </td>
-  </tr>
-  </tbody></table>
+<hr class="section-sep">
 
-  <hr class="section-sep">
+<section class="section" style="padding-bottom:0">
+  <h2>Selected Publications</h2>
+  <p>
+    Full list on <a href="{{ site.scholar_url }}">Google Scholar</a>.
+    See also <a href="{{ '/publications.html' | relative_url }}">all publications &rarr;</a>
+  </p>
+</section>
+{% assign selected = site.publications | where: "selected", true | sort: "date" | reverse %}
+{% for paper in selected %}
+  {% include publication.html pub=paper %}
+{% endfor %}
 
-  <!--==========================================================
-      SELECTED PUBLICATIONS
-      ==========================================================-->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:20px;width:100%;vertical-align:middle">
-      <heading>Selected Publications</heading>
-      <br>
-      <p>Full list on <a href="https://scholar.google.com/citations?hl=en&amp;user=IoJLLqQAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar</a>. See also <a href="publications.html">all publications &rarr;</a></p>
-    </td>
-  </tr>
-  </tbody></table>
+<hr class="section-sep">
 
-  <!-- Paper : LangAAI Biorxiv 2026 -->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr class="pub-row">
-    <!-- <td style="padding:15px;width:30%;vertical-align:middle">
-      <img style="width:100%;border-radius:8px;border:1px solid #ddd;"
-           src="images/pubs/langaai.jpg"
-           alt="SPICE logo" width="160" height="80">
-    </td> -->
-    <td style="padding:15px;width:100%;vertical-align:middle">
-      <a href="https://www.biorxiv.org/content/10.64898/2026.10.19.760314v1.full" target="_blank" rel="noopener">
-        <span class="papertitle"> Sequence-only antigen context improves modeling of antibody hypervariable regions </span>
-      </a>
-      <br>
-      <u>F. B. Ashraf</u>, S. Lonardi
-      <br>
-      <em>Biorxiv</em>, 2026
-      <br>
-      <a href="https://www.biorxiv.org/content/10.64898/2026.10.19.760314v1.full" target="_blank" rel="noopener">paper</a>
-      &nbsp;/&nbsp;
-      <a href="https://github.com/fbabd/LangAAI" target="_blank" rel="noopener">code</a>
-      <!-- <p>Developed LangAAI, a masked language model that conditions exclusively on antibody and antigen primary sequences and therefore does not require 3D structures, docking poses, or epitope annotations.</p> -->
-    </td>
-  </tr>
-  </tbody></table>
+<section class="section">
+  <h2>Software</h2>
+  <div class="entries">
+    {% for tool in site.data.software %}
+    <div class="when"><a href="{{ tool.url }}"><strong>{{ tool.name }}</strong></a><br><span class="software-kind">{{ tool.kind }}</span></div>
+    <div class="what">{{ tool.description }}</div>
+    {% endfor %}
+  </div>
+</section>
 
-  <!-- Paper : Ab-Affinity PloS CB -->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr class="pub-row">
-    <!-- <td style="padding:15px;width:30%;vertical-align:middle">
-      <img style="width:100%;border-radius:8px;border:1px solid #ddd;"
-           src="images/pubs/ploscb_abaffinity.png"
-           alt="AbAffinity" width="160" height="100">
-    </td> -->
-    <td style="padding:15px;width:100%;vertical-align:middle">
-      <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014924" target="_blank" rel="noopener">
-        <span class="papertitle">An antigen-specific protein language model guides CDR optimization for antibody design</span>
-      </a>
-      <br>
-      <u>F. B. Ashraf</u>, K. Paco, S. Zebardast, Z. Zhang, R. Mooney, C. J. D. Ojeda, M. P. Mendivil, R. M. Alam, E. Chen, I. Ogu, J. A. Lay, T. Y. Yang, F. L. B. da Silva, M. Johal, I. Tolstorukov, M. H. Sazinsky, A. Ray, S. Lonardi
-      <br>
-      <em>PLoS Computational Biology</em>, 2026
-      <br>
-      <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014924" target="_blank" rel="noopener">paper</a>
-      &nbsp;/&nbsp;
-      <a href="https://github.com/fbabd/AbAffinity" target="_blank" rel="noopener">code</a>
+<hr class="section-sep">
 
-      <!-- <p>A finetuned PLM-driven antibody design framework integrating genetic algorithms and simulated
-      annealing. Achieves &gt;100&times; binding affinity improvements over parental antibody.</p> -->
-    </td>
-  </tr>
-  </tbody></table>
-
-  <!-- Paper : SPICE NAR 2026 -->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr class="pub-row">
-    <!-- <td style="padding:15px;width:30%;vertical-align:middle">
-      <img style="width:100%;border-radius:8px;border:1px solid #ddd;"
-           src="images/pubs/spice_abstract.jpeg"
-           alt="SPICE logo" width="160" height="80">
-    </td> -->
-    <td style="padding:15px;width:100%;vertical-align:middle">
-      <a href="https://doi.org/10.1093/nar/gkag415" target="_blank" rel="noopener">
-        <span class="papertitle">Comparative structural analysis of protein complexes with SPICE</span>
-      </a>
-      <br>
-      <u>F. B. Ashraf</u>, S. Lonardi
-      <br>
-      <em>Nucleic Acids Research</em>, Web Server Issue, 2026
-      <br>
-      <a href="https://doi.org/10.1093/nar/gkag415" target="_blank" rel="noopener">paper</a>
-      &nbsp;/&nbsp;
-      <a href="https://spice.cs.ucr.edu/" target="_blank" rel="noopener">webapp</a>
-      <!-- <p>End-to-end web platform for comparative structural analysis of protein–protein complexes,
-      supporting interface characterization, energetic analysis, and variant-level comparison.</p> -->
-    </td>
-  </tr>
-  </tbody></table>
-
-  <!-- Paper : JCIM 2025 -->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr class="pub-row">
-    <!-- <td style="padding:15px;width:30%;vertical-align:middle">
-      <img style="width:100%;border-radius:8px;border:1px solid #ddd;"
-           src="images/pubs/jcim_abstract.gif"
-           alt="Struct Aware LLM" width="160" height="80">
-    </td> -->
-    <td style="padding:15px;width:100%;vertical-align:middle">
-      <a href="https://doi.org/10.1021/acs.jcim.5c00973" target="_blank" rel="noopener">
-        <span class="papertitle">Predicting Antibody–Antigen Interactions with Structure-Aware LLMs: Insights from SARS-CoV-2 Variants</span>
-      </a>
-      <br>
-      <u>F. B. Ashraf</u>, V. A. Madrigal, S. Lonardi
-      <br>
-      <em>Journal of Chemical Information and Modeling</em>, 2025
-      <br>
-      <a href="https://doi.org/10.1021/acs.jcim.5c00973" target="_blank" rel="noopener">paper</a>
-      &nbsp;/&nbsp;
-      <a href="https://github.com/fbabd/Structure-Aware-LLM-Ab-Ag-Interaction" target="_blank" rel="noopener">code</a>
-      <!-- <p>Structure-aware ESM2 framework that jointly predicts antibody binding and neutralization for SARS-CoV-2,
-      outperforming DeepAIR, AntiBERTa, AbMap, and A2Binder. Binding AUC improves from 0.84&nbsp;&rarr;&nbsp;0.93,
-      neutralization AUC from 0.88&nbsp;&rarr;&nbsp;0.95.</p> -->
-    </td>
-  </tr>
-  </tbody></table>
-
-  
-
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:0 20px 10px;"><a href="publications.html">All publications &rarr;</a></td>
-  </tr>
-  </tbody></table>
-
-  <hr class="section-sep">
-
-  <!--==========================================================
-      EDUCATION
-      ==========================================================-->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:20px;width:100%;vertical-align:middle">
-      <heading>Education</heading>
-      <br><br>
-      <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;"><tbody>
-        <tr valign="top">
-          <td style="white-space:nowrap;color:#888;padding-right:16px;padding-bottom:14px;"> </td>
-          <td style="padding-bottom:14px;">
-            <strong>Ph.D. in Computer Science</strong> (expected 2027)<br>
-            University of California, Riverside<br>
-            Advisor: <a href="https://www.cs.ucr.edu/~stelo/" target="_blank" rel="noopener">Prof. Stefano Lonardi</a>.
-          </td>
-        </tr>
-        <tr valign="top">
-          <td style="white-space:nowrap;color:#888;padding-right:16px;padding-bottom:14px;"> </td>
-          <td style="padding-bottom:14px;">
-            <strong>M.Sc. in Computer Science</strong><br>
-            University of California, Riverside
-          </td>
-        </tr>
-        <tr valign="top">
-          <td style="white-space:nowrap;color:#888;padding-right:16px;"> </td>
-          <td>
-            <strong>B.Sc. in Computer Science & Engineering</strong><br>
-            Islamic University of Technology, Bangladesh
-          </td>
-        </tr>
-      </tbody></table>
-    </td>
-  </tr>
-  </tbody></table>
-
-  <hr class="section-sep">
-
-  <!--==========================================================
-      FOOTER
-      ==========================================================-->
-  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:0 20px 0px;">
-      <p style="text-align:center;color:#aaa;font-size:14px;">
-        &copy; <script>document.write(new Date().getFullYear());</script> Faisal B. Ashraf &nbsp;&middot;&nbsp;
-        <a href="mailto:faisal.b.ashraf@gmail.com" style="color:#aaa;">faisal.b.ashraf@gmail.com</a>
-        &nbsp;&middot;&nbsp; Riverside, CA
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td style="padding:0 20px 20px;">
-      <p style="text-align:center;color:#aaa;font-size:14px;">
-        Design and source code from <a href="https://www.jonbarron.info/" target="_blank" rel="noopener">Jon Barron's website</a>
-      </p>
-    </td>
-  </tr>
-  </tbody></table>
-
-</td>
-</tr>
-</tbody></table>
-</body>
-</html>
+<section class="section">
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="what">
+      <strong>Ph.D. in Computer Science</strong> (expected 2027)<br>
+      University of California, Riverside<br>
+      Advisor: <a href="https://www.cs.ucr.edu/~stelo/">Prof. Stefano Lonardi</a>
+    </div>
+    <div class="what">
+      <strong>M.Sc. in Computer Science</strong><br>
+      University of California, Riverside
+    </div>
+    <div class="what">
+      <strong>B.Sc. in Computer Science &amp; Engineering</strong><br>
+      Islamic University of Technology, Bangladesh
+    </div>
+  </div>
+</section>
