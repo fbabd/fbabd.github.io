@@ -1,6 +1,6 @@
 ---
 title: "Experimental Validation of Variant Antibodies Guided by a Large Language Model and Optimized through Combinatorial Algorithms"
-authors: "S.anaz Zebardast, F. B. Ashraf, Z. Zhang, K. Paco, A. Ray, S. Lonardi, I. Tolstorukov"
+authors: "S. Zebardast, F. B. Ashraf, Z. Zhang, K. Paco, A. Ray, S. Lonardi, I. Tolstorukov"
 venue: "Journal of Immunology"
 year: 2026
 date: 2025-08-01
