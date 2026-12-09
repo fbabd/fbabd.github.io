@@ -6,7 +6,7 @@ year: 2022
 date: 2022-12-01
 type: conference
 selected: false
-url: "https://ieeexplore.ieee.org/abstract/document/10055636"
+paper_url: "https://ieeexplore.ieee.org/abstract/document/10055636"
 links:
   - name: paper
     url: "https://ieeexplore.ieee.org/abstract/document/10055636"

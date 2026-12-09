@@ -6,7 +6,7 @@ year: 2026
 date: 2026-11-01
 type: journal
 selected: true
-url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014924"
+paper_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014924"
 image: /images/pubs/ploscb_abaffinity.jpg
 links:
   - name: paper

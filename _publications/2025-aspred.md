@@ -7,7 +7,7 @@ year: 2025
 date: 2025-05-01
 type: workshop
 selected: false
-url: "https://doi.org/10.1093/jimmun/vkaf283.1885"
+paper_url: "https://doi.org/10.1093/jimmun/vkaf283.1885"
 image: /images/pubs/aspred_2025.jpg
 links:
   - name: paper

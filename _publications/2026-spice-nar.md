@@ -7,7 +7,7 @@ year: 2026
 date: 2026-05-01
 type: journal
 selected: true
-url: "https://doi.org/10.1093/nar/gkag415"
+paper_url: "https://doi.org/10.1093/nar/gkag415"
 image: /images/pubs/spice_abstract.jpg
 links:
   - name: paper

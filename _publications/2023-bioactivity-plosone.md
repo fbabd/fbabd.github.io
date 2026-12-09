@@ -6,7 +6,7 @@ year: 2023
 date: 2023-07-01
 type: journal
 selected: false
-url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288053"
+paper_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288053"
 image: /images/pubs/bioactivity_2023.jpg
 links:
   - name: paper

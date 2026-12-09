@@ -16,7 +16,8 @@
   <div class="pub-thumb"><img src="{{ pub.image | relative_url }}" alt="" loading="lazy"></div>
   {%- endif %}
   <div class="pub-body">
-    <a href="{{ pub.url }}" class="papertitle">{{ pub.title }}</a>
+    {%- assign paper_link = pub.paper_url | default: pub.links[0].url -%}
+    <a href="{{ paper_link }}" class="papertitle">{{ pub.title }}</a>
     <span class="pub-type pub-type-{{ pub.type }}">{{ label }}</span>
     <br>
     {{ pub.authors | replace: site.author.short_name, me }}

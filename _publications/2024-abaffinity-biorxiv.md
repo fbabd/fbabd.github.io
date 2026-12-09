@@ -7,7 +7,7 @@ year: 2024
 date: 2024-12-19
 type: preprint
 selected: false
-url: "https://www.biorxiv.org/content/10.1101/2024.12.19.629473v2"
+paper_url: "https://www.biorxiv.org/content/10.1101/2024.12.19.629473v2"
 image: /images/pubs/bioarxiv_abaffinity.jpg
 links:
   - name: paper

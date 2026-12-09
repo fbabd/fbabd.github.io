@@ -7,7 +7,7 @@ year: 2024
 date: 2024-01-15
 type: journal
 selected: false
-url: "https://www.cell.com/heliyon/fulltext/S2405-8440(24)00125-7"
+paper_url: "https://www.cell.com/heliyon/fulltext/S2405-8440(24)00125-7"
 image: /images/pubs/heliyon_2024.jpg
 links:
   - name: paper

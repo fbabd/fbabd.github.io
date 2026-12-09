@@ -6,7 +6,7 @@ year: 2026
 date: 2025-08-01
 type: abstract
 selected: false
-url: "https://academic.oup.com/jimmunol/article-abstract/215/Supplement_1/vkag141.1364/8745191"
+paper_url: "https://academic.oup.com/jimmunol/article-abstract/215/Supplement_1/vkag141.1364/8745191"
 image:  
 links:
   - name: paper

@@ -6,7 +6,7 @@ year: 2023
 date: 2023-01-01
 type: journal
 selected: false
-url: "https://link.springer.com/article/10.1007/s42979-022-01618-8"
+paper_url: "https://link.springer.com/article/10.1007/s42979-022-01618-8"
 image: /images/pubs/yoga_2023.jpg
 links:
   - name: paper

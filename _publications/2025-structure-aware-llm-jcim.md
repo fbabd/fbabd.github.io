@@ -6,7 +6,7 @@ year: 2025
 date: 2025-08-01
 type: journal
 selected: true
-url: "https://doi.org/10.1021/acs.jcim.5c00973"
+paper_url: "https://doi.org/10.1021/acs.jcim.5c00973"
 image: /images/pubs/jcim_abstract.jpg
 links:
   - name: paper

@@ -6,7 +6,7 @@ year: 2026
 date: 2026-10-19
 type: preprint
 selected: true
-url: "https://www.biorxiv.org/content/10.64898/2026.10.19.760314v1.full"
+paper_url: "https://www.biorxiv.org/content/10.64898/2026.10.19.760314v1.full"
 image: /images/pubs/langaai.jpg
 links:
   - name: paper

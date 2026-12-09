@@ -7,7 +7,7 @@ year: 2025
 date: 2025-03-01
 type: workshop
 selected: false
-url: "https://arxiv.org/abs/2603.04480"
+paper_url: "https://arxiv.org/abs/2603.04480"
 image: /images/pubs/abaffinity_aaai.jpg
 links:
   - name: paper
