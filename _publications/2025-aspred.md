@@ -5,7 +5,7 @@ venue: "Journal of Immunology"
 also: "NeurIPS LXAI Workshop, 2024"
 year: 2025
 date: 2025-05-01
-type: abstract
+type: workshop
 selected: false
 url: "https://doi.org/10.1093/jimmun/vkaf283.1885"
 image: /images/pubs/aspred_2025.jpg
