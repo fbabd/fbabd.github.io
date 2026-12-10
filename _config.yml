@@ -47,8 +47,9 @@ scholar_url: "https://scholar.google.com/citations?hl=en&user=IoJLLqQAAAAJ&view_
 
 # Job-market note on the homepage. Delete the line (or leave it empty) to hide it.
 job_market: >-
-  On the job market (graduating by Spring 2027), seeking Research Scientist
-  roles in AI/ML for protein and antibody design, or a postdoc.
+  <strong> Graduating Spring 2027: </strong> Looking for a Postdoctoral position (or Research Scientist 
+  role) where I can bridge generative AI and interface physics to design functional 
+  biologics and therapeutic proteins.
 
 # How many news items the homepage shows.
 news_on_home: 6
