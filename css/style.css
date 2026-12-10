@@ -74,7 +74,7 @@ h2 {
   width: 100%;
   max-width: 200px;
   height: auto;
-  aspect-ratio: 1 / 1.5;
+  aspect-ratio: 1 / 1.35;
   object-fit: cover;
   border-radius: 2%;
   margin-top: 35%;
