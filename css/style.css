@@ -78,7 +78,16 @@ h2 {
   object-fit: cover;
   border-radius: 2%;
   margin-top: 35%;
-  border: 1px solid #ddd;
+  /* border: 1px solid #ddd; */
+  /* Feather all 4 edges smoothly */
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, black 12%, black 88%, transparent),
+    linear-gradient(to bottom, transparent, black 12%, black 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, black 12%, black 88%, transparent),
+    linear-gradient(to bottom, transparent, black 12%, black 88%, transparent);
+  mask-composite: intersect;
 }
 .contact-links { text-align: center; }
 
