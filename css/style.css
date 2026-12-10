@@ -74,9 +74,10 @@ h2 {
   width: 100%;
   max-width: 200px;
   height: auto;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 1 / 1.5;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 2%;
+  margin-top: 35%;
   border: 1px solid #ddd;
 }
 .contact-links { text-align: center; }
